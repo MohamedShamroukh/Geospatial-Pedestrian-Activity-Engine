@@ -1,4 +1,4 @@
-# Geospatial Pedestrian Activity Engine (GPFE)
+# Geospatial Pedestrian Activity Engine (GPAE)
 
 [![Paper DOI](https://img.shields.io/badge/Paper-10.1016%2Fj.tbs.2026.101422-blue)](https://doi.org/10.1016/j.tbs.2026.101422)
 [![Dataset DOI](https://img.shields.io/badge/Dataset-10.17028%2Frd.lboro.33122717.v1-green)](https://doi.org/10.17028/rd.lboro.33122717.v1)
