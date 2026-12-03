@@ -7,7 +7,7 @@ An end-to-end GeoAI framework for predicting high-resolution, city-wide pedestri
 
 ---
 
-## 📖 Associated Research Paper
+## 📖 Associated Research Paper:
 
 This repository documents the methodology and analytical architecture introduced in:
 
